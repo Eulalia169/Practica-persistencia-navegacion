@@ -9,9 +9,12 @@ import SwiftUI
 
 @main
 struct Practica_persistencia_navegacionApp: App {
+    @State private var manager = AppManager()
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            VistaOnboarding()
+                .environment(manager)
         }
     }
 }
